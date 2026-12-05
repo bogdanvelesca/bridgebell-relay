@@ -1,4 +1,4 @@
-// Helm E2E Relay — Cloudflare Worker + Durable Object
+// BridgeBell E2E Relay — Cloudflare Worker + Durable Object
 // Passes opaque binary WebSocket frames between a paired Mac and iPhone.
 // Never decrypts, inspects, or logs frame contents.
 
